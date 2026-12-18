@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | 24 Hours of Le Mans</title>
+
+    <meta name="description"
+          content="User Dashboard - 24 Hours of Le Mans">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+    <link rel="stylesheet"
+          href="css/responsive-nav.css">
+
+</head>
+
+<body>
+
+    <!-- Background Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- ==========================
+         HEADER
+    =========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            <span>24 HOURS OF LE MANS</span>
+
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+
+            <a href="history.html">
+
+                <i class="fa-solid fa-book"></i>
+
+                History
+
+            </a>
+
+            <a href="cars.html">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                Cars
+
+            </a>
+
+            <a href="drivers.html">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Drivers
+
+            </a>
+
+            <a href="gallery.html">
+
+                <i class="fa-solid fa-images"></i>
+
+                Gallery
+
+            </a>
+
+        </nav>
+
+        <div class="header-actions">
+
+    <button
+        id="notificationBtn"
+        class="icon-btn">
+
+        <i class="fa-solid fa-bell"></i>
+
+    </button>
+
+    <!-- Admin Button -->
+    <button
+        id="adminBtn"
+        class="icon-btn"
+        title="Admin Panel"
+        style="display:none;">
+
+        <i class="fa-solid fa-user-shield"></i>
+
+    </button>
+
+    <button
+        id="logoutBtn"
+        class="logout-btn">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Logout
+
+    </button>
+
+</div>
+
+        <button class="portal-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- ==========================
+         HERO SECTION
+    =========================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                Welcome Back,
+
+                <span id="userName">
+
+                    Racer
+
+                </span>
+
+            </h1>
+
+            <p>
+
+                Manage your account, explore Le Mans history,
+                and continue your racing journey.
+
+            </p>
+
+        </div>
+
+        <div class="profile-card">
+
+            <div class="avatar">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+            <h2 id="profileName">
+
+                Meet Sondagar
+
+            </h2>
+
+            <p id="profileEmail">
+
+                example@email.com
+
+            </p>
+
+            <span class="member-badge">
+
+                <i class="fa-solid fa-medal"></i>
+
+                Premium Member
+
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         DASHBOARD CONTENT
+    =========================== -->
+
+    <main class="dashboard">
+                <!-- ==========================
+             STATISTICS
+        =========================== -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <h2 id="favoriteDrivers">0</h2>
+
+                <p>Favorite Drivers</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                <h2 id="favoriteCars">0</h2>
+
+                <p>Favorite Cars</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-images"></i>
+
+                <h2 id="galleryViews">0</h2>
+
+                <p>Gallery Views</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-newspaper"></i>
+
+                <h2 id="newsRead">0</h2>
+
+                <p>Articles Read</p>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================
+             QUICK ACTIONS
+        =========================== -->
+
+        <section class="quick-actions">
+
+            <h2>
+
+                Quick Actions
+
+            </h2>
+
+            <div class="action-grid">
+
+                <a href="history.html" class="action-card">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    <span>History</span>
+
+                </a>
+
+                <a href="cars.html" class="action-card">
+
+                    <i class="fa-solid fa-car"></i>
+
+                    <span>Cars</span>
+
+                </a>
+
+                <a href="drivers.html" class="action-card">
+
+                    <i class="fa-solid fa-user-group"></i>
+
+                    <span>Drivers</span>
+
+                </a>
+
+                <a href="gallery.html" class="action-card">
+
+                    <i class="fa-solid fa-images"></i>
+
+                    <span>Gallery</span>
+
+                </a>
+
+
+                <a href="profile.html" class="action-card">
+
+                    <i class="fa-solid fa-user-gear"></i>
+
+                    <span>Profile</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================
+             RECENT ACTIVITY
+        =========================== -->
+
+        <section class="activity-section">
+
+            <h2>
+
+                Recent Activity
+
+            </h2>
+
+            <div class="activity-list">
+
+                <div class="activity-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <div>
+
+                        <h4>Successfully Logged In</h4>
+
+                        <p id="lastLogin">
+
+                            Just Now
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="activity-item">
+
+                    <i class="fa-solid fa-key"></i>
+
+                    <div>
+
+                        <h4>Password Protected</h4>
+
+                        <p>
+
+                            Your account security is active.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="activity-item">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    <div>
+
+                        <h4>Account Created</h4>
+
+                        <p id="memberSince">
+
+                            Member since 2026
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ==========================
+         FOOTER
+    =========================== -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 24 Hours of Le Mans
+
+            <span>|</span>
+
+            Internship Project
+
+            <span>|</span>
+
+            Designed & Developed by
+
+            <strong>Meet Sondagar</strong>
+
+        </p>
+
+    </footer>
+
+    <!-- SweetAlert2 -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Dashboard JS -->
+
+    <script defer src="js/dashboard.js"></script>
+    <script defer src="js/nav.js"></script>
+
+</body>
+
+</html>

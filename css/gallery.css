@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.8);
+    z-index:1000;
+}
+
+.logo{
+    font-family:'Orbitron',sans-serif;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.active{
+    color:red !important;
+}
+
+.hero{
+    height:60vh;
+    min-height:360px;
+    padding:90px 6% 40px;
+    text-align:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.5),
+    rgba(0,0,0,.8)),
+    url("../assets/images/gallery-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-family:'Orbitron',sans-serif;
+}
+
+.gallery-grid{
+    padding:100px 10%;
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(min(100%,260px),1fr));
+
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:.4s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px red;
+}
+
+footer{
+    text-align:center;
+    padding:50px;
+    background:#080808;
+}
+/* =========================
+   LIGHTBOX
+========================= */
+
+#lightbox{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+    rgba(0,0,0,.95);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+#lightbox.active{
+    display:flex;
+}
+
+#lightbox img{
+
+    max-width:90%;
+    max-height:90%;
+
+    border-radius:20px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width:900px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .gallery-grid{
+        padding:70px 6%;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero{
+        height:50vh;
+        min-height:300px;
+    }
+
+    .hero h1{
+        font-size:2.1rem;
+    }
+
+    .gallery-grid{
+        padding:50px 5%;
+        gap:16px;
+    }
+
+    .gallery-grid img{
+        height:240px;
+    }
+
+    footer{
+        padding:40px 5%;
+    }
+
+}

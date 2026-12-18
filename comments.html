@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Comments & Reviews | 24 Hours of Le Mans</title>
+
+    <meta name="description"
+          content="Share your reviews and comments about the 24 Hours of Le Mans.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/comments.css">
+    <link rel="stylesheet"
+          href="css/responsive-nav.css">
+
+</head>
+
+<body>
+
+    <!-- Background Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- ==========================
+         HEADER
+    =========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            <span>
+
+                24 HOURS OF LE MANS
+
+            </span>
+
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+
+            <a href="cars.html">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                Cars
+
+            </a>
+
+            <a href="drivers.html">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Drivers
+
+            </a>
+
+            <a href="favorites.html">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Favorites
+
+            </a>
+
+            <a href="comments.html"
+               class="active">
+
+                <i class="fa-solid fa-comment"></i>
+
+                Reviews
+
+            </a>
+
+        </nav>
+
+        <button class="portal-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <!-- ==========================
+         HERO
+    =========================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                COMMUNITY REVIEWS
+
+            </h1>
+
+            <p>
+
+                Share your opinion about Le Mans,
+                Hypercars and legendary drivers.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         REVIEW SUMMARY
+    =========================== -->
+
+    <section class="rating-summary">
+
+        <div class="summary-card">
+
+            <h2>
+
+                Average Rating
+
+            </h2>
+
+            <div id="averageStars"
+                 class="stars">
+
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+
+            </div>
+
+            <h3 id="averageRating">
+
+                0.0
+
+            </h3>
+
+            <p>
+
+                Based on
+                <span id="reviewCount">
+
+                    0
+
+                </span>
+
+                Reviews
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         REVIEW FORM
+    =========================== -->
+
+    <section class="review-form-section">
+
+        <div class="review-form-card">
+
+            <h2>
+
+                Write a Review
+
+            </h2>
+
+            <form id="reviewForm">
+
+                <div class="input-group">
+
+                    <label>
+
+                        Rating
+
+                    </label>
+
+                    <div class="rating-select"
+                         id="ratingSelect">
+
+                        <i class="fa-regular fa-star"
+                           data-rating="1"></i>
+
+                        <i class="fa-regular fa-star"
+                           data-rating="2"></i>
+
+                        <i class="fa-regular fa-star"
+                           data-rating="3"></i>
+
+                        <i class="fa-regular fa-star"
+                           data-rating="4"></i>
+
+                        <i class="fa-regular fa-star"
+                           data-rating="5"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+
+                        Your Review
+
+                    </label>
+
+                    <textarea
+
+                        id="reviewText"
+
+                        rows="6"
+
+                        maxlength="500"
+
+                        placeholder="Share your Le Mans experience..."></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    id="submitReview">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Submit Review
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+        <!-- ==========================
+         REVIEWS LIST
+    =========================== -->
+
+    <section class="reviews-section">
+
+        <div class="section-header">
+
+            <h2>
+
+                Community Reviews
+
+            </h2>
+
+            <p>
+
+                Read what other racing fans think.
+
+            </p>
+
+        </div>
+
+        <!-- Empty State -->
+
+        <div id="emptyState"
+             class="empty-state">
+
+            <i class="fa-regular fa-comments"></i>
+
+            <h3>
+
+                No Reviews Yet
+
+            </h3>
+
+            <p>
+
+                Be the first person to share
+                your opinion.
+
+            </p>
+
+        </div>
+
+        <!-- Dynamic Reviews -->
+
+        <div id="reviewsContainer"
+             class="reviews-container">
+
+            <!-- Reviews will be added by JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         REVIEW STATISTICS
+    =========================== -->
+
+    <section class="review-stats">
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-star"></i>
+
+            <h3 id="totalReviews">
+
+                0
+
+            </h3>
+
+            <p>
+
+                Total Reviews
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h3 id="totalUsers">
+
+                0
+
+            </h3>
+
+            <p>
+
+                Reviewers
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-thumbs-up"></i>
+
+            <h3 id="positiveRate">
+
+                0%
+
+            </h3>
+
+            <p>
+
+                Positive Reviews
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         FOOTER
+    =========================== -->
+
+    <footer class="footer">
+
+        <h3>
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            24 HOURS OF LE MANS
+
+        </h3>
+
+        <p>
+
+            Engineering. Performance. Endurance.
+
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">
+
+                Home
+
+            </a>
+
+            <a href="cars.html">
+
+                Cars
+
+            </a>
+
+            <a href="drivers.html">
+
+                Drivers
+
+            </a>
+
+            <a href="favorites.html">
+
+                Favorites
+
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- SweetAlert2 -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript -->
+
+    <script defer src="js/comments.js"></script>
+    <script defer src="js/nav.js"></script>
+
+</body>
+
+</html>

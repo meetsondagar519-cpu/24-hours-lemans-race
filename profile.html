@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>User Profile | 24 Hours of Le Mans</title>
+
+    <meta name="description"
+          content="Manage your profile and account settings.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/profile.css">
+    <link rel="stylesheet"
+          href="css/responsive-nav.css">
+
+</head>
+
+<body>
+
+    <!-- Background Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- ==========================
+         HEADER
+    =========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            <span>24 HOURS OF LE MANS</span>
+
+        </div>
+
+        <nav class="navbar">
+
+            <a href="dashboard.html">
+
+                <i class="fa-solid fa-table-columns"></i>
+
+                Dashboard
+
+            </a>
+
+            <a href="history.html">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                History
+
+            </a>
+
+            <a href="cars.html">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                Cars
+
+            </a>
+
+            <a href="drivers.html">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Drivers
+
+            </a>
+
+            <a href="gallery.html">
+
+                <i class="fa-solid fa-images"></i>
+
+                Gallery
+
+            </a>
+
+        </nav>
+
+        <button
+            id="logoutBtn"
+            class="logout-btn">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+
+        </button>
+
+        <button class="portal-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <!-- ==========================
+         PROFILE SECTION
+    =========================== -->
+
+    <section class="profile-section">
+
+        <!-- Left Profile Card -->
+
+        <aside class="profile-card">
+
+            <div class="profile-image">
+
+                <i class="fa-solid fa-user"
+                   id="avatarIcon"></i>
+
+            </div>
+
+            <button
+                id="uploadAvatarBtn"
+                class="upload-btn">
+
+                <i class="fa-solid fa-camera"></i>
+
+                Upload Photo
+
+            </button>
+
+            <input
+                type="file"
+                id="avatarInput"
+                accept="image/*"
+                hidden>
+
+            <h2 id="profileName">
+
+                Meet Sondagar
+
+            </h2>
+
+            <p id="profileEmail">
+
+                example@email.com
+
+            </p>
+
+            <div class="profile-info">
+
+                <div class="info-item">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                    <span id="memberSince">
+
+                        Member Since 2026
+
+                    </span>
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <span id="lastLogin">
+
+                        Last Login: Today
+
+                    </span>
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>
+
+                        Account Status: Active
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Right Content -->
+
+        <div class="profile-content">
+
+            <!-- Edit Profile -->
+
+            <div class="profile-box">
+
+                <h2>
+
+                    <i class="fa-solid fa-user-pen"></i>
+
+                    Edit Profile
+
+                </h2>
+
+                <form id="profileForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label>
+
+                                Full Name
+
+                            </label>
+
+                            <input
+                                type="text"
+                                id="fullName"
+                                placeholder="Enter your full name">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>
+
+                                Email Address
+
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter your email">
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label>
+
+                                Phone Number
+
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="+91 XXXXX XXXXX">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>
+
+                                Username
+
+                            </label>
+
+                            <input
+                                type="text"
+                                id="username"
+                                placeholder="Username">
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Bio
+
+                        </label>
+
+                        <textarea
+                            id="bio"
+                            rows="4"
+                            placeholder="Tell us something about yourself..."></textarea>
+                                                </div>
+
+                    <button
+                        type="submit"
+                        class="save-btn">
+
+                        <i class="fa-solid fa-floppy-disk"></i>
+
+                        Save Changes
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- ==========================
+                 CHANGE PASSWORD
+            =========================== -->
+
+            <div class="profile-box">
+
+                <h2>
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Change Password
+
+                </h2>
+
+                <form id="passwordForm">
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Current Password
+
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="currentPassword"
+                                placeholder="Current Password">
+
+                            <span
+                                class="toggle-password"
+                                data-target="currentPassword">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            New Password
+
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="newPassword"
+                                placeholder="New Password">
+
+                            <span
+                                class="toggle-password"
+                                data-target="newPassword">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Confirm Password
+
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm Password">
+
+                            <span
+                                class="toggle-password"
+                                data-target="confirmPassword">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="save-btn">
+
+                        <i class="fa-solid fa-key"></i>
+
+                        Update Password
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- ==========================
+                 ACCOUNT STATISTICS
+            =========================== -->
+
+            <div class="profile-box">
+
+                <h2>
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Account Statistics
+
+                </h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <i class="fa-solid fa-right-to-bracket"></i>
+
+                        <h3 id="loginCount">0</h3>
+
+                        <p>Total Logins</p>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <i class="fa-solid fa-table-columns"></i>
+
+                        <h3 id="dashboardVisits">0</h3>
+
+                        <p>Dashboard Visits</p>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <i class="fa-solid fa-calendar-check"></i>
+
+                        <h3 id="accountAge">0</h3>
+
+                        <p>Days as Member</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ==========================
+                 DANGER ZONE
+            =========================== -->
+
+            <div class="profile-box danger-zone">
+
+                <h2>
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Danger Zone
+
+                </h2>
+
+                <p>
+
+                    These actions are permanent and cannot be undone.
+
+                </p>
+
+                <div class="danger-actions">
+
+                    <button
+                        id="logoutAccount"
+                        class="logout-btn">
+
+                        <i class="fa-solid fa-right-from-bracket"></i>
+
+                        Logout
+
+                    </button>
+
+                    <button
+                        id="deleteAccount"
+                        class="delete-btn">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                        Delete Account
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         FOOTER
+    =========================== -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 24 Hours of Le Mans
+
+            <span>|</span>
+
+            Internship Project
+
+            <span>|</span>
+
+            Designed & Developed by
+
+            <strong>Meet Sondagar</strong>
+
+        </p>
+
+    </footer>
+
+    <!-- SweetAlert2 -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript -->
+
+    <script defer src="js/profile.js"></script>
+    <script defer src="js/nav.js"></script>
+
+</body>
+
+</html>

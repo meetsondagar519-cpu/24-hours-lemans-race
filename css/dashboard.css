@@ -1,0 +1,1244 @@
+/* ==================================================
+   24 HOURS OF LE MANS
+   Dashboard Page
+   Part 1/5
+================================================== */
+
+/* ==========================================
+   GOOGLE FONTS
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    min-height:100vh;
+
+    font-family:'Poppins',sans-serif;
+
+    color:#ffffff;
+
+    overflow-x:hidden;
+
+    background:
+    linear-gradient(rgba(0,0,0,.80),rgba(0,0,0,.88)),
+    url("../images/login-bg.jpg") center/cover fixed no-repeat;
+
+}
+
+/* ==========================================
+   OVERLAY
+========================================== */
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at top right,
+    rgba(225,6,0,.18),
+    transparent 40%),
+
+    radial-gradient(circle at bottom left,
+    rgba(255,255,255,.04),
+    transparent 35%);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+/* ==========================================
+   GLOBAL LINKS
+========================================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button{
+
+    font-family:'Poppins',sans-serif;
+
+    cursor:pointer;
+
+    border:none;
+
+    outline:none;
+
+}
+
+/* ==========================================
+   MAIN DASHBOARD
+========================================== */
+
+.dashboard{
+
+    width:min(1200px,92%);
+
+    margin:40px auto;
+
+}
+
+/* ==========================================
+   COMMON GLASS EFFECT
+========================================== */
+
+.stat-card,
+
+.profile-card,
+
+.activity-section,
+
+.quick-actions{
+
+    background:rgba(20,20,20,.72);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.quick-actions h2,
+
+.activity-section h2{
+
+    font-family:'Orbitron',sans-serif;
+
+    font-size:24px;
+
+    color:#ffffff;
+
+    margin-bottom:24px;
+
+    letter-spacing:1px;
+
+}
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+
+    width:100%;
+
+    padding:18px 6%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:rgba(15,15,15,.78);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.logo i{
+
+    color:#E10600;
+
+    font-size:28px;
+
+}
+
+.logo span{
+
+    font-family:'Orbitron',sans-serif;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    letter-spacing:1px;
+
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.navbar{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.navbar a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 16px;
+
+    border-radius:12px;
+
+    color:#d5d5d5;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s ease;
+
+}
+
+.navbar a i{
+
+    color:#E10600;
+
+    font-size:15px;
+
+}
+
+.navbar a:hover{
+
+    background:rgba(225,6,0,.15);
+
+    color:#ffffff;
+
+}
+
+.navbar a.active{
+
+    background:#E10600;
+
+    color:#ffffff;
+
+}
+
+.navbar a.active i{
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+   HEADER ACTIONS
+========================================== */
+
+.header-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+/* Icon Button */
+
+.icon-btn{
+
+    width:46px;
+
+    height:46px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.06);
+
+    color:#ffffff;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s ease;
+
+}
+
+.icon-btn:hover{
+
+    background:#E10600;
+
+    transform:translateY(-2px);
+
+}
+
+/* Logout */
+
+.logout-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    background:#E10600;
+
+    color:#ffffff;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s ease;
+
+}
+
+.logout-btn:hover{
+
+    background:#c60000;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+
+    width:min(1200px,92%);
+
+    margin:45px auto 30px;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:28px;
+
+    align-items:center;
+
+}
+
+.hero-content h1{
+
+    font-family:'Orbitron',sans-serif;
+
+    font-size:42px;
+
+    line-height:1.4;
+
+    margin-bottom:18px;
+
+}
+
+.hero-content span{
+
+    color:#E10600;
+
+}
+
+.hero-content p{
+
+    max-width:620px;
+
+    color:#c8c8c8;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+}
+
+/* ==========================================
+   PROFILE CARD
+========================================== */
+
+.profile-card{
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+.avatar{
+
+    width:90px;
+
+    height:90px;
+
+    margin:0 auto 18px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#E10600,#8a0000);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:38px;
+
+    color:#ffffff;
+
+}
+
+.profile-card h2{
+
+    font-size:22px;
+
+    margin-bottom:8px;
+
+}
+
+.profile-card p{
+
+    color:#bdbdbd;
+
+    font-size:14px;
+
+    margin-bottom:18px;
+
+}
+
+.member-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    background:rgba(225,6,0,.15);
+
+    color:#E10600;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+/* ==========================================
+   STATISTICS GRID
+========================================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:24px;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================
+   STAT CARD
+========================================== */
+
+.stat-card{
+
+    padding:30px 25px;
+
+    text-align:center;
+
+    transition:.35s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.08),
+        transparent
+    );
+
+    transition:.6s;
+
+}
+
+.stat-card:hover::before{
+
+    left:100%;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(225,6,0,.35);
+
+    box-shadow:0 25px 45px rgba(225,6,0,.18);
+
+}
+
+.stat-card i{
+
+    font-size:40px;
+
+    color:#E10600;
+
+    margin-bottom:18px;
+
+}
+
+.stat-card h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    color:#ffffff;
+
+}
+
+.stat-card p{
+
+    color:#bdbdbd;
+
+    font-size:15px;
+
+    letter-spacing:.5px;
+
+}
+
+/* ==========================================
+   QUICK ACTIONS
+========================================== */
+
+.quick-actions{
+
+    padding:30px;
+
+    margin-bottom:40px;
+
+}
+
+.action-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+.action-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:15px;
+
+    min-height:160px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s ease;
+
+    color:#ffffff;
+
+}
+
+.action-card:hover{
+
+    background:rgba(225,6,0,.12);
+
+    border-color:#E10600;
+
+    transform:translateY(-6px);
+
+}
+
+.action-card i{
+
+    font-size:40px;
+
+    color:#E10600;
+
+    transition:.3s ease;
+
+}
+
+.action-card:hover i{
+
+    transform:scale(1.15);
+
+}
+
+.action-card span{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+}
+/* ==========================================
+   RECENT ACTIVITY
+========================================== */
+
+.activity-section{
+
+    padding:30px;
+
+    margin-bottom:40px;
+
+}
+
+.activity-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* ==========================================
+   ACTIVITY ITEM
+========================================== */
+
+.activity-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    padding:18px 20px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:16px;
+
+    transition:.35s ease;
+
+}
+
+.activity-item:hover{
+
+    transform:translateX(8px);
+
+    background:rgba(225,6,0,.08);
+
+    border-color:rgba(225,6,0,.35);
+
+}
+
+.activity-item i{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:rgba(225,6,0,.15);
+
+    color:#E10600;
+
+    font-size:20px;
+
+    flex-shrink:0;
+
+}
+
+.activity-item h4{
+
+    font-size:17px;
+
+    color:#ffffff;
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+}
+
+.activity-item p{
+
+    color:#bdbdbd;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+/* ==========================================
+   PROFILE CARD EFFECTS
+========================================== */
+
+.profile-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.35s ease;
+
+}
+
+.profile-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        135deg,
+        rgba(225,6,0,.12),
+        transparent 65%
+    );
+
+    opacity:0;
+
+    transition:.35s ease;
+
+    pointer-events:none;
+
+}
+
+.profile-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:rgba(225,6,0,.35);
+
+    box-shadow:0 25px 45px rgba(225,6,0,.18);
+
+}
+
+.profile-card:hover::before{
+
+    opacity:1;
+
+}
+
+.avatar{
+
+    transition:.35s ease;
+
+}
+
+.profile-card:hover .avatar{
+
+    transform:scale(1.08) rotate(5deg);
+
+}
+
+/* ==========================================
+   MEMBER BADGE
+========================================== */
+
+.member-badge{
+
+    box-shadow:0 8px 20px rgba(225,6,0,.18);
+
+    transition:.35s ease;
+
+}
+
+.member-badge:hover{
+
+    background:#E10600;
+
+    color:#ffffff;
+
+}
+
+.member-badge:hover i{
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+   ICON BUTTON EFFECTS
+========================================== */
+
+.icon-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.icon-btn::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:0;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    transition:.4s ease;
+
+}
+
+.icon-btn:hover::after{
+
+    width:120%;
+
+    height:120%;
+
+}
+
+.icon-btn i{
+
+    position:relative;
+
+    z-index:1;
+
+}
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    width:100%;
+
+    margin-top:60px;
+
+    padding:20px;
+
+    text-align:center;
+
+    background:rgba(15,15,15,.80);
+
+    backdrop-filter:blur(16px);
+
+    -webkit-backdrop-filter:blur(16px);
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer p{
+
+    color:#bdbdbd;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.footer span{
+
+    color:#E10600;
+
+    margin:0 8px;
+
+}
+
+.footer strong{
+
+    color:#ffffff;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero,
+.stats-grid,
+.quick-actions,
+.activity-section{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.logo i{
+
+    animation:logoPulse 2.5s infinite;
+
+}
+
+@keyframes logoPulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#E10600;
+
+    border-radius:30px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff2b22;
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+    .hero{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-content p{
+
+        max-width:100%;
+
+    }
+
+    .profile-card{
+
+        max-width:420px;
+
+        margin:0 auto;
+
+    }
+
+    .header{
+
+        flex-wrap:wrap;
+
+        gap:18px;
+
+        justify-content:center;
+
+    }
+
+    .navbar{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+    .header{
+
+        padding:15px;
+
+    }
+
+    .logo span{
+
+        font-size:16px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:30px;
+
+    }
+
+    .navbar{
+
+        gap:10px;
+
+    }
+
+    .navbar a{
+
+        font-size:14px;
+
+        padding:8px 12px;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .action-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .logout-btn{
+
+        padding:10px 16px;
+
+        font-size:14px;
+
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+    .dashboard{
+
+        width:94%;
+
+    }
+
+    .hero{
+
+        margin-top:25px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:24px;
+
+    }
+
+    .hero-content p{
+
+        font-size:14px;
+
+    }
+
+    .action-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stat-card{
+
+        padding:24px 20px;
+
+    }
+
+    .activity-item{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .activity-item i{
+
+        margin-bottom:8px;
+
+    }
+
+    .footer p{
+
+        font-size:12px;
+
+    }
+
+}

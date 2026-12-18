@@ -1,0 +1,300 @@
+/* =====================================
+   SHARED RESPONSIVE NAVBAR & MOBILE MENU
+===================================== */
+
+header,
+.header {
+    z-index: 1000;
+}
+
+.navbar {
+    transition: background 0.25s ease, padding 0.25s ease, box-shadow 0.25s ease;
+}
+
+header > .navbar .nav-links {
+    align-items: center;
+    gap: clamp(14px, 2vw, 28px);
+}
+
+header > .navbar .nav-links a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+header > .navbar .nav-links a.active {
+    color: #ff2a2a;
+}
+
+/* Sign In CTA button consistency */
+header > .navbar .signin-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 20px;
+    border: 2px solid #e10600;
+    border-radius: 999px;
+    background: rgba(225, 6, 0, 0.08);
+    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 600;
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+header > .navbar .signin-btn:hover {
+    background: #e10600;
+    color: #ffffff;
+    box-shadow: 0 0 18px rgba(225, 6, 0, 0.45);
+    transform: translateY(-1px);
+}
+
+/* Hamburger button (Public + Portal) */
+.menu-btn,
+.portal-menu-btn {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.menu-btn:hover,
+.portal-menu-btn:hover,
+.menu-btn[aria-expanded="true"],
+.portal-menu-btn[aria-expanded="true"] {
+    background: rgba(225, 6, 0, 0.18);
+    border-color: rgba(225, 6, 0, 0.7);
+    color: #ffffff;
+}
+
+.menu-btn:active,
+.portal-menu-btn:active {
+    transform: scale(0.95);
+}
+
+/* Mobile & Tablet Navigation */
+@media (max-width: 960px) {
+    /* Public Pages Navbar */
+    header > .navbar {
+        padding: 14px 5% !important;
+        background: rgba(8, 8, 10, 0.92) !important;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    header > .navbar .menu-btn {
+        display: inline-flex;
+    }
+
+    header > .navbar .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px !important;
+        padding: 0 20px;
+        margin: 0;
+        background: rgba(10, 10, 14, 0.97);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-top: 1px solid rgba(225, 6, 0, 0.35);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 22px 45px rgba(0, 0, 0, 0.78);
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        pointer-events: none;
+        transition: max-height 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, padding 0.25s ease;
+    }
+
+    header > .navbar .nav-links.active {
+        max-height: calc(100dvh - 72px);
+        opacity: 1;
+        padding: 14px 20px 20px;
+        overflow-y: auto;
+        pointer-events: auto;
+    }
+
+    header > .navbar .nav-links li {
+        width: 100%;
+    }
+
+    header > .navbar .nav-links a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 10px;
+        font-size: 1rem;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.9);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        transition: background 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+    }
+
+    header > .navbar .nav-links li:last-child a {
+        border-bottom: none;
+    }
+
+    header > .navbar .nav-links a:hover,
+    header > .navbar .nav-links a.active {
+        background: rgba(225, 6, 0, 0.14);
+        color: #ffffff;
+        padding-left: 18px;
+    }
+
+    header > .navbar .nav-links a.active {
+        border-left: 3px solid #e10600;
+    }
+
+    header > .navbar .nav-links .signin-btn {
+        justify-content: center;
+        margin-top: 8px;
+        padding: 12px 18px;
+        border-radius: 12px;
+        border-bottom: 2px solid #e10600;
+        background: rgba(225, 6, 0, 0.16);
+    }
+
+    header > .navbar .nav-links .signin-btn:hover {
+        padding-left: 18px;
+        background: #e10600;
+    }
+
+    /* Portal Pages Header (dashboard, favorites, comments, profile) */
+    .header {
+        top: 0;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 12px !important;
+        padding: 12px 18px !important;
+        height: auto !important;
+        background: rgba(10, 10, 14, 0.95) !important;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .header .logo {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .header .logo span {
+        font-size: 0.95rem !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .header .portal-menu-btn {
+        display: inline-flex;
+        order: 3;
+    }
+
+    .header .header-actions,
+    .header > .logout-btn {
+        order: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: auto !important;
+        flex-shrink: 0;
+    }
+
+    .header > .logout-btn {
+        padding: 8px 14px !important;
+        font-size: 0.85rem !important;
+    }
+
+    .header .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 4px !important;
+        padding: 0 18px !important;
+        margin: 0 !important;
+        background: rgba(10, 10, 14, 0.97);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-top: 1px solid rgba(225, 6, 0, 0.35);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 22px 45px rgba(0, 0, 0, 0.78);
+        overflow: hidden !important;
+        max-height: 0;
+        opacity: 0;
+        pointer-events: none;
+        transition: max-height 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, padding 0.25s ease;
+    }
+
+    .header .navbar.active {
+        max-height: calc(100dvh - 72px);
+        opacity: 1;
+        padding: 12px 18px 18px !important;
+        pointer-events: auto;
+        overflow-y: auto !important;
+    }
+
+    .header .navbar a {
+        display: flex !important;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        padding: 11px 14px !important;
+        border-radius: 10px;
+        font-size: 0.95rem !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .header .navbar a:last-child {
+        border-bottom: none;
+    }
+
+    .header .navbar a:hover,
+    .header .navbar a.active {
+        background: rgba(225, 6, 0, 0.16);
+        color: #ffffff;
+    }
+}
+
+@media (max-width: 480px) {
+    header > .navbar .logo {
+        font-size: 1.25rem !important;
+        letter-spacing: 2px;
+    }
+
+    .header .logo span {
+        font-size: 0.85rem !important;
+    }
+
+    .header > .logout-btn span {
+        display: none;
+    }
+}

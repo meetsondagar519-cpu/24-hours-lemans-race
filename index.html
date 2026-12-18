@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 Hours of Le Mans</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive-nav.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script defer src="js/main.js"></script>
+    <script defer src="js/nav.js"></script>
+
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="lights">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <h1>24 HOURS OF LE MANS</h1>
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                LE MANS
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="drivers.html">Drivers</a></li>
+                <li><a href="circuit.html">Circuit</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorites.html"><i class="fa-solid fa-heart"></i> Favorites</a></li>
+                <li>
+                    <a href="login.html" class="signin-btn">
+                        <i class="fa-solid fa-user"></i>
+                        Sign In
+                    </a>
+                </li>
+            </ul>
+
+            <button class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/images/cars-bg.jpg">
+            <source src="assets/videos/lemans.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <p>WORLD'S GREATEST ENDURANCE RACE</p>
+
+            <h1>
+                24 HOURS OF<br>
+                LE MANS
+            </h1>
+
+            <a href="#countdown" class="hero-btn">
+                EXPLORE RACE
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section id="countdown" class="countdown">
+
+        <h2>COUNTDOWN TO THE NEXT RACE</h2>
+
+        <div class="timer">
+
+            <div class="box">
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+
+            <div class="box">
+                <span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+
+            <div class="box">
+                <span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+
+            <div class="box">
+                <span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORY PREVIEW -->
+    <section class="history-preview">
+
+        <div class="left">
+
+            <h2>A CENTURY OF LEGENDS</h2>
+
+            <p>
+                Since 1923, Le Mans has tested the world's greatest
+                manufacturers, drivers and machines in the ultimate
+                battle of speed, reliability and endurance.
+            </p>
+
+            <a href="history.html">
+                DISCOVER HISTORY
+            </a>
+
+        </div>
+
+        <div class="right">
+            <img src="assets/images/history.jpg" alt="Historic Le Mans racing cars" loading="lazy">
+        </div>
+
+    </section>
+
+    <!-- HYPERCAR SECTION -->
+    <section class="hypercars">
+
+        <h2>2026 HYPERCAR CLASS</h2>
+
+        <div class="car-grid">
+
+            <div class="car-card">
+                <img src="assets/images/ferrari.jpg" alt="Ferrari 2026 Hypercar" loading="lazy">
+                <h3>Ferrari</h3>
+            </div>
+
+            <div class="car-card">
+                <img src="assets/images/toyota.jpg" alt="Toyota 2026 Hypercar" loading="lazy">
+                <h3>Toyota</h3>
+            </div>
+
+            <div class="car-card">
+                <img src="assets/images/porsche.jpg" alt="Porsche 2026 Hypercar" loading="lazy">
+                <h3>Porsche</h3>
+            </div>
+
+            <div class="car-card">
+                <img src="assets/images/cadillac.jpg" alt="Cadillac 2026 Hypercar" loading="lazy">
+                <h3>Cadillac</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+
+        <div class="stat">
+            <h3>24</h3>
+            <p>Hours</p>
+        </div>
+
+        <div class="stat">
+            <h3>13.626 km</h3>
+            <p>Track Length</p>
+        </div>
+
+        <div class="stat">
+            <h3>300+</h3>
+            <p>Drivers</p>
+        </div>
+
+        <div class="stat">
+            <h3>100+</h3>
+            <p>Years Of History</p>
+        </div>
+
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+
+        <h2>MOMENTS OF GLORY</h2>
+
+        <div class="gallery-grid">
+
+            <img src="assets/images/gallery1.jpg" alt="Le Mans race track action" loading="lazy">
+            <img src="assets/images/gallery2.jpg" alt="Le Mans pit stop" loading="lazy">
+            <img src="assets/images/gallery3.jpg" alt="Le Mans winning moment" loading="lazy">
+
+        </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <h2>JOIN THE ENDURANCE COMMUNITY</h2>
+
+        <form>
+
+            <input type="email" placeholder="Enter your email" aria-label="Email address for newsletter" required>
+
+            <button type="submit">
+                SUBSCRIBE
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>24 HOURS OF LE MANS</h2>
+
+        <p>
+            The ultimate endurance racing experience.
+        </p>
+
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">X</a>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

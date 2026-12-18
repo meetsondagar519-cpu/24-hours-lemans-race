@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Le Mans Hypercars | 24 Hours of Le Mans</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <link rel="stylesheet"
+          href="css/cars.css">
+    <link rel="stylesheet"
+          href="css/responsive-nav.css">
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         NAVBAR
+    =========================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                LE MANS
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="history.html">
+
+                        History
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="cars.html"
+                       class="active">
+
+                        Cars
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="drivers.html">
+
+                        Drivers
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="circuit.html">
+
+                        Circuit
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="gallery.html">
+
+                        Gallery
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="favorites.html">
+
+                        <i class="fa-solid fa-heart"></i>
+
+                        Favorites
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="login.html" class="signin-btn">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        Sign In
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+            <button class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ==========================
+         HERO
+    =========================== -->
+
+    <section class="cars-hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <p>
+
+                2026 GRID
+
+            </p>
+
+            <h1>
+
+                LE MANS
+
+                <br>
+
+                HYPERCARS
+
+            </h1>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         INTRO
+    =========================== -->
+
+    <section class="intro">
+
+        <h2>
+
+            THE FASTEST MACHINES OF ENDURANCE RACING
+
+        </h2>
+
+        <p>
+
+            The Hypercar category represents the pinnacle
+            of endurance racing technology.
+
+            Built for speed, reliability and efficiency,
+            these machines battle for 24 hours at the
+            legendary Circuit de la Sarthe.
+
+        </p>
+
+    </section>
+
+    <!-- ==========================
+         CARS GRID
+    =========================== -->
+
+    <section class="cars-grid">
+
+        <!-- Ferrari -->
+
+        <div class="car-card">
+
+            <button
+
+                class="favorite-btn"
+
+                onclick="toggleFavorite({
+
+                    id:'ferrari499p',
+
+                    type:'car',
+
+                    title:'Ferrari 499P',
+
+                    image:'assets/images/ferrari499p.jpg',
+
+                    description:'Ferrari modern Le Mans Hypercar.'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/ferrari499p.jpg"
+                 alt="Ferrari 499P" loading="lazy" decoding="async">
+
+            <div class="car-info">
+
+                <h3>
+
+                    Ferrari 499P
+
+                </h3>
+
+                <p>
+
+                    Ferrari's modern Le Mans weapon
+                    and centenary winner.
+
+                </p>
+
+                <div class="specs">
+
+                    <span>
+
+                        680 HP
+
+                    </span>
+
+                    <span>
+
+                        Hybrid
+
+                    </span>
+
+                    <span>
+
+                        AWD
+
+                    </span>
+
+                </div>
+
+               
+            </div>
+
+        </div>
+
+        <!-- Porsche -->
+
+        <div class="car-card">
+
+            <button
+
+                class="favorite-btn"
+
+                onclick="toggleFavorite({
+
+                    id:'porsche963',
+
+                    type:'car',
+
+                    title:'Porsche 963',
+
+                    image:'assets/images/porsche963.jpg',
+
+                    description:'Porsche Hybrid Hypercar.'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/porsche963.jpg"
+                 alt="Porsche 963" loading="lazy" decoding="async">
+
+            <div class="car-info">
+
+                <h3>
+
+                    Porsche 963
+
+                </h3>
+
+                <p>
+
+                    Porsche's challenger aiming
+                    to extend its Le Mans legacy.
+
+                </p>
+
+                <div class="specs">
+
+                    <span>680 HP</span>
+
+                    <span>Hybrid</span>
+
+                    <span>AWD</span>
+
+                </div>
+
+
+                
+            </div>
+
+        </div>
+
+        <!-- Toyota -->
+
+        <div class="car-card">
+
+            <button
+
+                class="favorite-btn"
+
+                onclick="toggleFavorite({
+
+                    id:'toyotagr010',
+
+                    type:'car',
+
+                    title:'Toyota GR010',
+
+                    image:'assets/images/toyotagr010.jpg',
+
+                    description:'Toyota endurance racing legend.'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/toyotagr010.jpg"
+                 alt="Toyota GR010" loading="lazy" decoding="async">
+
+            <div class="car-info">
+
+                <h3>
+
+                    Toyota GR010
+
+                </h3>
+
+                <p>
+
+                    Built from years of endurance
+                    racing dominance.
+
+                </p>
+
+                <div class="specs">
+
+                    <span>680 HP</span>
+
+                    <span>Hybrid</span>
+
+                    <span>AWD</span>
+
+                </div>
+
+
+                
+            </div>
+
+        </div>
+                <!-- Cadillac -->
+
+        <div class="car-card">
+
+            <button
+                class="favorite-btn"
+                onclick="toggleFavorite({
+
+                    id:'cadillacvseriesr',
+
+                    type:'car',
+
+                    title:'Cadillac V-Series.R',
+
+                    image:'assets/images/cadillacvseriesr.jpg',
+
+                    description:'American V8 thunder meets modern hybrid technology.'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/cadillacvseriesr.jpg"
+                 alt="Cadillac V-Series.R" loading="lazy" decoding="async">
+
+            <div class="car-info">
+
+                <h3>Cadillac V-Series.R</h3>
+
+                <p>
+
+                    American V8 thunder meets modern
+                    hybrid technology.
+
+                </p>
+
+                <div class="specs">
+
+                    <span>680 HP</span>
+
+                    <span>Hybrid</span>
+
+                    <span>RWD</span>
+
+                </div>
+
+
+            
+            </div>
+
+        </div>
+
+        <!-- Peugeot -->
+
+        <div class="car-card">
+
+            <button
+                class="favorite-btn"
+                onclick="toggleFavorite({
+
+                    id:'peugeot9x8',
+
+                    type:'car',
+
+                    title:'Peugeot 9X8',
+
+                    image:'assets/images/peugeot9x8.jpg',
+
+                    description:'Radical French design built for endurance battles.'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/peugeot9x8.jpg"
+                 alt="Peugeot 9X8" loading="lazy" decoding="async">
+
+            <div class="car-info">
+
+                <h3>Peugeot 9X8</h3>
+
+                <p>
+
+                    Radical French design built
+                    for endurance battles.
+
+                </p>
+
+                <div class="specs">
+
+                    <span>680 HP</span>
+
+                    <span>Hybrid</span>
+
+                    <span>AWD</span>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <!-- BMW -->
+
+        <div class="car-card">
+
+            <button
+                class="favorite-btn"
+                onclick="toggleFavorite({
+
+                    id:'bmwmhybridv8',
+
+                    type:'car',
+
+                    title:'BMW M Hybrid V8',
+
+                    image:'assets/images/bmwmhybrid.jpg',
+
+                    description:'German engineering returns to endurance racing.'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/bmwmhybrid.jpg"
+                 alt="BMW M Hybrid V8" loading="lazy" decoding="async">
+
+            <div class="car-info">
+
+                <h3>BMW M Hybrid V8</h3>
+
+                <p>
+
+                    German engineering returns
+                    to endurance racing.
+
+                </p>
+
+                <div class="specs">
+
+                    <span>680 HP</span>
+
+                    <span>Hybrid</span>
+
+                    <span>AWD</span>
+
+                </div>
+
+
+              
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PERFORMANCE -->
+
+    <section class="performance">
+
+        <h2>HYPERCAR PERFORMANCE</h2>
+
+        <div class="performance-grid">
+
+            <div class="performance-card">
+
+                <h3>340+</h3>
+
+                <p>Top Speed (km/h)</p>
+
+            </div>
+
+            <div class="performance-card">
+
+                <h3>680</h3>
+
+                <p>Maximum Horsepower</p>
+
+            </div>
+
+            <div class="performance-card">
+
+                <h3>24</h3>
+
+                <p>Hours of Racing</p>
+
+            </div>
+
+            <div class="performance-card">
+
+                <h3>13.626</h3>
+
+                <p>Circuit Length (km)</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURED -->
+
+    <section class="featured">
+
+        <div class="featured-content">
+
+            <h2>
+
+                THE FUTURE OF ENDURANCE RACING
+
+            </h2>
+
+            <p>
+
+                Hypercars combine efficiency,
+                aerodynamics and cutting-edge
+                hybrid systems to create the
+                most advanced endurance racing
+                machines ever built.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+
+            24 HOURS OF LE MANS
+
+        </h3>
+
+        <p>
+
+            Engineering. Performance. Endurance.
+
+        </p>
+
+        <a href="index.html">
+
+            ← Back To Home
+
+        </a>
+
+    </footer>
+
+    <!-- SweetAlert2 -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript -->
+
+    <script defer src="js/cars.js"></script>
+    <script defer src="js/nav.js"></script>
+    
+
+
+
+</body>
+
+</html>

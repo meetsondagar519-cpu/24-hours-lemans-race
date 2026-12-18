@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Ferrari 499P | 24 Hours of Le Mans</title>
+
+    <meta
+        name="description"
+        content="Ferrari 499P Hypercar - Complete Le Mans Information">
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link
+        rel="stylesheet"
+        href="css/ferrari.css">
+
+    <link
+        rel="stylesheet"
+        href="css/responsive-nav.css">
+
+</head>
+
+<body>
+
+<!-- =====================================
+     NAVBAR
+===================================== -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            LE MANS
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="history.html">
+
+                    History
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a
+                    href="cars.html"
+                    class="active">
+
+                    Cars
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="drivers.html">
+
+                    Drivers
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="circuit.html">
+
+                    Circuit
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="gallery.html">
+
+                    Gallery
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="favorites.html">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Favorites
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="login.html" class="signin-btn">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Sign In
+
+                </a>
+
+            </li>
+
+        </ul>
+
+        <button class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+
+</header>
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <p>
+
+            HYPERCAR
+
+        </p>
+
+        <h1>
+
+            Ferrari 499P
+
+        </h1>
+
+        <span>
+
+            The Return Of Ferrari To Le Mans Glory
+
+        </span>
+
+        <div class="hero-buttons">
+
+            <a
+                href="#specs"
+                class="primary-btn">
+
+                Explore
+
+            </a>
+
+            <a
+                href="comments.html?item=ferrari&type=car"
+                class="secondary-btn">
+
+                <i class="fa-solid fa-star"></i>
+
+                Reviews
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section class="about">
+
+    <div class="about-image">
+
+        <img
+            src="assets/images/ferrari499p.jpg"
+            alt="Ferrari 499P" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="about-content">
+
+        <h2>
+
+            Ferrari Returns To Endurance Racing
+
+        </h2>
+
+        <p>
+
+            Ferrari made one of the greatest
+            comebacks in motorsport history with
+            the Ferrari 499P Hypercar.
+
+            After more than 50 years away from
+            the top class of Le Mans, Ferrari
+            returned to fight for overall victory
+            against Toyota, Porsche, Cadillac,
+            BMW and Peugeot.
+
+        </p>
+
+        <p>
+
+            Combining cutting-edge hybrid
+            technology, aerodynamics and
+            legendary Italian engineering,
+            the 499P immediately became one of
+            the fastest Hypercars on the grid.
+
+        </p>
+
+        <button
+
+            class="favorite-btn"
+
+            onclick="toggleFavorite({
+
+                id:'ferrari499p',
+
+                type:'car',
+
+                title:'Ferrari 499P',
+
+                image:'assets/images/ferrari499p.jpg',
+
+                description:'Ferrari Hypercar'
+
+            })">
+
+            <i class="fa-regular fa-heart"></i>
+
+            Add To Favorites
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     SPECIFICATIONS
+===================================== -->
+
+<section
+    id="specs"
+    class="specifications">
+
+    <h2>
+
+        Technical Specifications
+
+    </h2>
+
+    <div class="spec-grid">
+
+        <div class="spec-card">
+
+            <i class="fa-solid fa-gauge-high"></i>
+
+            <h3>
+
+                Top Speed
+
+            </h3>
+
+            <span>
+
+                340 km/h
+
+            </span>
+
+        </div>
+
+        <div class="spec-card">
+
+            <i class="fa-solid fa-bolt"></i>
+
+            <h3>
+
+                Horsepower
+
+            </h3>
+
+            <span>
+
+                680 HP
+
+            </span>
+
+        </div>
+
+        <div class="spec-card">
+
+            <i class="fa-solid fa-car-side"></i>
+
+            <h3>
+
+                Drivetrain
+
+            </h3>
+
+            <span>
+
+                AWD Hybrid
+
+            </span>
+
+        </div>
+
+        <div class="spec-card">
+
+            <i class="fa-solid fa-weight-hanging"></i>
+
+            <h3>
+
+                Weight
+
+            </h3>
+
+            <span>
+
+                1030 kg
+
+            </span>
+
+        </div>
+                <div class="spec-card">
+
+            <i class="fa-solid fa-engine"></i>
+
+            <h3>
+
+                Engine
+
+            </h3>
+
+            <span>
+
+                3.0L Twin-Turbo V6
+
+            </span>
+
+        </div>
+
+        <div class="spec-card">
+
+            <i class="fa-solid fa-battery-half"></i>
+
+            <h3>
+
+                Hybrid System
+
+            </h3>
+
+            <span>
+
+                800V Energy Recovery
+
+            </span>
+
+        </div>
+
+        <div class="spec-card">
+
+            <i class="fa-solid fa-gears"></i>
+
+            <h3>
+
+                Transmission
+
+            </h3>
+
+            <span>
+
+                7-Speed Sequential
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     LE MANS ACHIEVEMENTS
+===================================== -->
+
+<section class="achievements">
+
+    <h2>
+
+        Le Mans Achievements
+
+    </h2>
+
+    <div class="achievement-grid">
+
+        <div class="achievement-card">
+
+            <i class="fa-solid fa-trophy"></i>
+
+            <h3>
+
+                Winner
+
+            </h3>
+
+            <p>
+
+                24 Hours of Le Mans 2023
+
+            </p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <i class="fa-solid fa-trophy"></i>
+
+            <h3>
+
+                Winner
+
+            </h3>
+
+            <p>
+
+                24 Hours of Le Mans 2024
+
+            </p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            <h3>
+
+                Hypercar Era
+
+            </h3>
+
+            <p>
+
+                Ferrari's first Hypercar built
+                for the FIA World Endurance Championship.
+
+            </p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h3>
+
+                Legendary Return
+
+            </h3>
+
+            <p>
+
+                Ferrari returned to the top class
+                after more than five decades.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     GALLERY
+===================================== -->
+
+<section class="gallery">
+
+    <h2>
+
+        Ferrari 499P Gallery
+
+    </h2>
+
+    <div class="gallery-grid">
+
+        <img
+            src="assets/images/ferrari499p.jpg"
+            alt="Ferrari 499P" loading="lazy" decoding="async">
+
+        <img
+            src="assets/images/ferrari1.jpg"
+            alt="Ferrari Front" loading="lazy" decoding="async">
+
+        <img
+            src="assets/images/ferrari2.jpg"
+            alt="Ferrari Side" loading="lazy" decoding="async">
+
+        <img
+            src="assets/images/ferrari3.jpg"
+            alt="Ferrari Racing" loading="lazy" decoding="async">
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     PERFORMANCE
+===================================== -->
+
+<section class="performance">
+
+    <h2>
+
+        Performance Statistics
+
+    </h2>
+
+    <div class="progress-container">
+
+        <div class="progress-box">
+
+            <div class="progress-title">
+
+                Top Speed
+
+                <span>
+
+                    98%
+
+                </span>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    class="progress-fill speed">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-box">
+
+            <div class="progress-title">
+
+                Acceleration
+
+                <span>
+
+                    96%
+
+                </span>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    class="progress-fill acceleration">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-box">
+
+            <div class="progress-title">
+
+                Reliability
+
+                <span>
+
+                    94%
+
+                </span>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    class="progress-fill reliability">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-box">
+
+            <div class="progress-title">
+
+                Hybrid Efficiency
+
+                <span>
+
+                    97%
+
+                </span>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    class="progress-fill hybrid">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =====================================
+     ACTION BUTTONS
+===================================== -->
+
+<section class="actions">
+
+    <h2>
+
+        Explore More
+
+    </h2>
+
+    <div class="action-buttons">
+
+        <a
+            href="cars.html"
+            class="action-btn">
+
+            <i class="fa-solid fa-car-side"></i>
+
+            Back To Cars
+
+        </a>
+
+        <a
+            href="comments.html?item=ferrari"
+            class="action-btn review">
+
+            <i class="fa-solid fa-star"></i>
+
+            Read Reviews
+
+        </a>
+
+        <button
+
+            class="action-btn favorite"
+
+            onclick="toggleFavorite({
+
+                id:'ferrari499p',
+
+                type:'car',
+
+                title:'Ferrari 499P',
+
+                image:'assets/images/ferrari499p.jpg',
+
+                description:'Ferrari Hypercar'
+
+            })">
+
+            <i class="fa-regular fa-heart"></i>
+
+            Add To Favorites
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>
+
+            24 HOURS OF LE MANS
+
+        </h2>
+
+        <p>
+
+            Ferrari 499P represents the return of
+            Ferrari to the pinnacle of endurance
+            racing. Combining innovation,
+            performance and legendary Italian
+            engineering, it has already secured
+            its place in Le Mans history.
+
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">
+
+                Home
+
+            </a>
+
+            <a href="cars.html">
+
+                Cars
+
+            </a>
+
+            <a href="drivers.html">
+
+                Drivers
+
+            </a>
+
+            <a href="gallery.html">
+
+                Gallery
+
+            </a>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 24 Hours of Le Mans Fan Project.
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+
+<script defer src="js/ferrari.js"></script>
+<script defer src="js/nav.js"></script>
+
+</body>
+
+</html>

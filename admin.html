@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Panel | 24 Hours of Le Mans</title>
+
+    <meta name="description"
+          content="Admin dashboard for managing the 24 Hours of Le Mans website.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/admin.css">
+
+</head>
+
+<body>
+
+    <!-- Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- ==========================
+         SIDEBAR
+    =========================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            <h2>Le Mans</h2>
+
+            <span>ADMIN</span>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li>
+
+                    <a href="#dashboard"
+                       class="active">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        Dashboard
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#users">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        Users
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#activity">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        Activity
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#analytics">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                        Analytics
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="dashboard.html">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        Website
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <button
+            id="adminLogout"
+            class="logout-btn">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </button>
+
+    </aside>
+
+    <!-- ==========================
+         MAIN CONTENT
+    =========================== -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Admin Dashboard
+
+                </h1>
+
+                <p>
+
+                    Manage users and monitor website activity.
+
+                </p>
+
+            </div>
+
+            <div class="admin-profile">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <div>
+
+                    <h3>Administrator</h3>
+
+                    <span>System Control Panel</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- ==========================
+             DASHBOARD CARDS
+        =========================== -->
+
+        <section
+            id="dashboard"
+            class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2 id="totalUsers">
+
+                    0
+
+                </h2>
+
+                <p>Total Users</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-user-check"></i>
+
+                <h2 id="activeUsers">
+
+                    0
+
+                </h2>
+
+                <p>Active Users</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+
+                <h2 id="totalLogins">
+
+                    0
+
+                </h2>
+
+                <p>Total Logins</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <h2 id="dashboardVisits">
+
+                    0
+
+                </h2>
+
+                <p>Dashboard Visits</p>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================
+             USER MANAGEMENT
+        =========================== -->
+
+        <section
+            id="users"
+            class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    <i class="fa-solid fa-users"></i>
+
+                    User Management
+
+                </h2>
+
+                <input
+                    type="search"
+                    id="searchUser"
+                    placeholder="Search by name or email...">
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Name</th>
+
+                            <th>Email</th>
+
+                            <th>Username</th>
+
+                            <th>Status</th>
+
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="userTableBody">
+                                            </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================
+             ANALYTICS
+        =========================== -->
+
+        <section
+            id="analytics"
+            class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Analytics
+
+                </h2>
+
+            </div>
+
+            <div class="chart-container">
+
+                <canvas id="userChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================
+             RECENT ACTIVITY
+        =========================== -->
+
+        <section
+            id="activity"
+            class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Recent Activity
+
+                </h2>
+
+            </div>
+
+            <ul
+                id="activityList"
+                class="activity-list">
+
+                <li>
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    Admin panel initialized.
+
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- ==========================
+             QUICK ACTIONS
+        =========================== -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    Quick Actions
+
+                </h2>
+
+            </div>
+
+            <div class="action-buttons">
+
+                <button
+                    id="exportUsers"
+                    class="action-btn export">
+
+                    <i class="fa-solid fa-file-csv"></i>
+
+                    Export Users
+
+                </button>
+
+                <button
+                    id="resetDatabase"
+                    class="action-btn danger">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                    Reset Database
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ==========================
+         FOOTER
+    =========================== -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 24 Hours of Le Mans
+
+            <span>|</span>
+
+            Admin Control Panel
+
+            <span>|</span>
+
+            Designed & Developed by
+
+            <strong>Meet Sondagar</strong>
+
+        </p>
+
+    </footer>
+
+    <!-- ==========================
+         CHART.JS
+    =========================== -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- ==========================
+         SWEETALERT2
+    =========================== -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- ==========================
+         JAVASCRIPT
+    =========================== -->
+
+    <script defer src="js/admin.js"></script>
+
+</body>
+
+</html>

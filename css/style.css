@@ -1,0 +1,765 @@
+/* =====================================
+   GOOGLE FONT RESET
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* =====================================
+   CUSTOM SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#c00000;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#ff0000;
+}
+
+/* =====================================
+   LOADER
+===================================== */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#000;
+    z-index:9999;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    transition:opacity 0.35s ease, visibility 0.35s ease;
+}
+
+#loader h1{
+    font-family:'Orbitron',sans-serif;
+    margin-top:30px;
+    font-size:2rem;
+    letter-spacing:4px;
+    text-align:center;
+}
+
+.lights{
+    display:flex;
+    gap:15px;
+}
+
+.lights span{
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    background:#440000;
+
+    animation:startLights 1s infinite;
+}
+
+.lights span:nth-child(2){
+    animation-delay:.2s;
+}
+
+.lights span:nth-child(3){
+    animation-delay:.4s;
+}
+
+.lights span:nth-child(4){
+    animation-delay:.6s;
+}
+
+.lights span:nth-child(5){
+    animation-delay:.8s;
+}
+
+@keyframes startLights{
+
+    0%{
+        background:#440000;
+    }
+
+    50%{
+        background:red;
+        box-shadow:0 0 30px red;
+    }
+
+    100%{
+        background:#440000;
+    }
+
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(12px);
+
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:800;
+    color:#fff;
+    letter-spacing:3px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:red;
+}
+
+.menu-btn{
+    display:none;
+    font-size:2rem;
+    cursor:pointer;
+    background:none;
+    border:none;
+    color:inherit;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero{
+    height:100vh;
+    height:100dvh;
+    width:100%;
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero video{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        rgba(0,0,0,.6),
+        rgba(0,0,0,.8)
+    );
+}
+
+.hero-content{
+    position:relative;
+    z-index:5;
+    text-align:center;
+}
+
+.hero-content p{
+    letter-spacing:5px;
+    margin-bottom:20px;
+    color:#ddd;
+}
+
+.hero-content h1{
+    font-size:6rem;
+    line-height:1;
+    font-family:'Orbitron',sans-serif;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    display:inline-block;
+
+    padding:15px 40px;
+
+    text-decoration:none;
+    color:white;
+
+    border:2px solid red;
+
+    transition:.4s;
+}
+
+.hero-btn:hover{
+    background:red;
+    box-shadow:0 0 30px red;
+}
+
+/* =====================================
+   COUNTDOWN
+===================================== */
+
+.countdown{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.countdown h2{
+    font-size:3rem;
+    margin-bottom:50px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.box{
+    width:180px;
+    padding:35px;
+
+    background:#101010;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    border-radius:20px;
+}
+
+.box span{
+    font-size:3rem;
+    font-weight:700;
+    color:red;
+}
+
+.box p{
+    margin-top:10px;
+}
+
+/* =====================================
+   HISTORY SECTION
+===================================== */
+
+.history-preview{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:80px;
+
+    padding:120px 10%;
+}
+
+.left{
+    flex:1;
+}
+
+.left h2{
+    font-size:3rem;
+    margin-bottom:20px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.left p{
+    line-height:1.8;
+    color:#ccc;
+    margin-bottom:30px;
+}
+
+.left a{
+    text-decoration:none;
+    color:white;
+
+    padding:15px 35px;
+
+    border:2px solid red;
+    transition:.4s;
+}
+
+.left a:hover{
+    background:red;
+}
+
+.right{
+    flex:1;
+}
+
+.right img{
+    width:100%;
+    border-radius:20px;
+    object-fit:cover;
+}
+/* =====================================
+   HYPERCARS SECTION
+===================================== */
+
+.hypercars{
+    padding:120px 10%;
+    text-align:center;
+}
+
+.hypercars h2{
+    font-size:3rem;
+    margin-bottom:60px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.car-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+    gap:30px;
+}
+
+.car-card{
+    background:#0f0f0f;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    cursor:pointer;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.car-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(255,0,0,.35);
+}
+
+.car-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.car-card h3{
+    padding:20px;
+    font-size:1.4rem;
+    font-family:'Orbitron',sans-serif;
+}
+
+/* =====================================
+   STATS
+===================================== */
+
+.stats{
+    padding:120px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));
+    gap:30px;
+}
+
+.stat{
+    text-align:center;
+    background:#101010;
+    padding:40px 20px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.3s;
+}
+
+.stat:hover{
+    transform:scale(1.05);
+}
+
+.stat h3{
+    font-size:3rem;
+    color:red;
+    margin-bottom:10px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.stat p{
+    color:#ccc;
+}
+
+/* =====================================
+   GALLERY
+===================================== */
+
+.gallery{
+    padding:120px 10%;
+}
+
+.gallery h2{
+    text-align:center;
+    margin-bottom:60px;
+    font-size:3rem;
+    font-family:'Orbitron',sans-serif;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:18px;
+    transition:.4s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.04);
+    box-shadow:0 0 25px rgba(255,0,0,.4);
+}
+
+/* =====================================
+   NEWSLETTER
+===================================== */
+
+.newsletter{
+    padding:120px 10%;
+    text-align:center;
+}
+
+.newsletter h2{
+    font-size:3rem;
+    margin-bottom:40px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.newsletter form{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.newsletter input{
+    width:420px;
+    max-width:100%;
+    padding:18px;
+
+    border:none;
+    outline:none;
+
+    border-radius:10px;
+    font-size:1rem;
+}
+
+.newsletter button{
+    padding:18px 35px;
+
+    border:none;
+    cursor:pointer;
+
+    background:red;
+    color:white;
+
+    border-radius:10px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.newsletter button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px red;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer{
+    background:#080808;
+    text-align:center;
+    padding:60px 10%;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer h2{
+    font-family:'Orbitron',sans-serif;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#aaa;
+    margin-bottom:25px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#fff;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:red;
+}
+
+/* =====================================
+   FADE ANIMATION
+===================================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.hero-content{
+    animation:fadeUp 0.7s ease;
+}
+
+/* =====================================
+   MOBILE MENU
+===================================== */
+
+@media(max-width:900px){
+
+    .hero-content h1{
+        font-size:4rem;
+    }
+
+    .history-preview{
+        flex-direction:column;
+        gap:40px;
+    }
+
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media(max-width:768px){
+
+    .countdown h2,
+    .hypercars h2,
+    .gallery h2,
+    .newsletter h2,
+    .left h2{
+        font-size:2.2rem;
+    }
+
+    .hero-content h1{
+        font-size:3.3rem;
+    }
+
+    .box{
+        width:140px;
+        padding:25px;
+    }
+
+    .box span{
+        font-size:2.3rem;
+    }
+
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:480px){
+
+    .navbar{
+        padding:18px 5%;
+    }
+
+    .logo{
+        font-size:1.2rem;
+    }
+
+    .hero-content p{
+        letter-spacing:2px;
+        font-size:.8rem;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .hero-btn{
+        padding:12px 28px;
+    }
+
+    .countdown,
+    .history-preview,
+    .hypercars,
+    .stats,
+    .gallery,
+    .newsletter{
+        padding:80px 5%;
+    }
+
+    .box{
+        width:120px;
+        padding:20px;
+    }
+
+    .box span{
+        font-size:2rem;
+    }
+
+    .newsletter input{
+        width:100%;
+    }
+
+    .newsletter button{
+        width:100%;
+    }
+
+}
+
+/* =====================================
+   PREMIUM RED GLOW EFFECT
+===================================== */
+
+.car-card,
+.stat,
+.box{
+    position:relative;
+}
+
+.car-card::before,
+.stat::before,
+.box::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,0,0,.15),
+        transparent
+    );
+
+    opacity:0;
+    transition:.4s;
+}
+
+.car-card:hover::before,
+.stat:hover::before,
+.box:hover::before{
+    opacity:1;
+}
+
+/* =====================================
+   SELECTION COLOR
+===================================== */
+
+::selection{
+    background:red;
+    color:white;
+}
+/* ===================================
+   SIGN IN BUTTON
+=================================== */
+
+.signin-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    padding:10px 24px;
+
+    border:2px solid #E10600;
+
+    border-radius:30px;
+
+    background:transparent;
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:all .35s ease;
+
+}
+
+.signin-btn i{
+
+    font-size:14px;
+
+}
+
+.signin-btn:hover{
+
+    background:#E10600;
+
+    color:#ffffff;
+
+    box-shadow:0 0 20px rgba(225,6,0,.45);
+
+    transform:translateY(-2px);
+
+}

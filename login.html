@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login | 24 Hours of Le Mans</title>
+
+    <meta name="description"
+          content="Login to access your 24 Hours of Le Mans dashboard.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/login.css">
+
+</head>
+
+<body>
+
+    <!-- Background Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- Login Section -->
+
+    <section class="login-section">
+
+        <div class="login-card">
+
+            <!-- Logo -->
+
+            <div class="logo">
+
+                <i class="fa-solid fa-flag-checkered"></i>
+
+                <h1>24 HOURS OF LE MANS</h1>
+
+                <p>
+                    Welcome Back Racer
+                </p>
+
+            </div>
+
+            <!-- Login Form -->
+
+            <form id="loginForm">
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label for="email">
+
+                        Email Address
+
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+
+                            type="email"
+
+                            id="email"
+
+                            name="email"
+
+                            placeholder="Enter your email"
+
+                            autocomplete="email"
+
+                            required>
+
+                    </div>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="form-group">
+
+                    <label for="password">
+
+                        Password
+
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+
+                            type="password"
+
+                            id="password"
+
+                            name="password"
+
+                            placeholder="Enter your password"
+
+                            autocomplete="current-password"
+
+                            required>
+
+                        <span
+                            class="toggle-password"
+                            id="togglePassword">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- Remember -->
+
+                <div class="login-options">
+
+                    <label class="remember">
+
+                        <input
+                            type="checkbox"
+                            id="rememberMe">
+
+                        <span>
+
+                            Remember Me
+
+                        </span>
+
+                    </label>
+
+                    <a href="forgot-password.html"
+                       class="forgot-password">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+                                <!-- Login Button -->
+
+                <button
+                    type="submit"
+                    class="login-btn">
+
+                    <i class="fa-solid fa-right-to-bracket"></i>
+
+                    Login to Account
+
+                </button>
+
+            </form>
+
+
+            <!-- Register -->
+
+            <div class="register-link">
+
+                <p>
+
+                    Don't have an account?
+
+                    <a href="register.html">
+
+                        Create Account
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 24 Hours of Le Mans
+
+            <span>|</span>
+
+            Internship Project
+
+            <span>|</span>
+
+            Designed & Developed by
+
+            <strong>Meet Sondagar</strong>
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+     
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script defer src="js/login.js"></script>
+
+</body>
+
+</html> 

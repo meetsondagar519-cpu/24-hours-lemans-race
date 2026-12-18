@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Drivers | Le Mans</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <link rel="stylesheet"
+          href="css/drivers.css">
+    <link rel="stylesheet"
+          href="css/responsive-nav.css">
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         NAVBAR
+    =========================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                LE MANS
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="history.html">
+
+                        History
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="cars.html">
+
+                        Cars
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="drivers.html"
+                       class="active">
+
+                        Drivers
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="circuit.html">
+
+                        Circuit
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="gallery.html">
+
+                        Gallery
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="favorites.html">
+
+                        <i class="fa-solid fa-heart"></i>
+
+                        Favorites
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="login.html" class="signin-btn">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        Sign In
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+            <button class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ==========================
+         HERO
+    =========================== -->
+
+    <section class="hero">
+
+        <h1>
+
+            LEGENDS OF ENDURANCE
+
+        </h1>
+
+    </section>
+
+    <!-- ==========================
+         DRIVERS GRID
+    =========================== -->
+
+    <section class="drivers-grid">
+
+        <!-- Antonio Fuoco -->
+
+        <div class="driver-card">
+
+            <button
+
+                class="favorite-btn"
+
+                onclick="toggleFavorite({
+
+                    id:'antonio_fuoco',
+
+                    type:'driver',
+
+                    title:'Antonio Fuoco',
+
+                    image:'assets/images/driver1.jpg',
+
+                    description:'Ferrari AF Corse'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/driver1.jpg"
+                 alt="Antonio Fuoco" loading="lazy" decoding="async">
+
+            <h3>
+
+                Antonio Fuoco
+
+            </h3>
+
+            <p>
+
+                Ferrari AF Corse
+
+            </p>
+
+            <button class="view-details-btn" 
+                    data-id="antonio-fuoco" 
+                    data-title="Antonio Fuoco" 
+                    data-stats="Ferrari AF Corse" 
+                    data-image="assets/images/driver1.jpg">
+                VIEW DETAILS
+            </button>
+
+        </div>
+
+        <!-- Kevin Estre -->
+
+        <div class="driver-card">
+
+            <button
+
+                class="favorite-btn"
+
+                onclick="toggleFavorite({
+
+                    id:'kevin_estre',
+
+                    type:'driver',
+
+                    title:'Kevin Estre',
+
+                    image:'assets/images/driver2.jpg',
+
+                    description:'Porsche Penske'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/driver2.jpg"
+                 alt="Kevin Estre" loading="lazy" decoding="async">
+
+            <h3>
+
+                Kevin Estre
+
+            </h3>
+
+            <p>
+
+                Porsche Penske
+
+            </p>
+
+            <button class="view-details-btn" 
+                    data-id="kevin-estre" 
+                    data-title="Kevin Estre" 
+                    data-stats="Porsche Penske" 
+                    data-image="assets/images/driver2.jpg">
+                VIEW DETAILS
+            </button>
+
+        </div>
+                <!-- Sébastien Buemi -->
+
+        <div class="driver-card">
+
+            <button
+                class="favorite-btn"
+                onclick="toggleFavorite({
+
+                    id:'sebastien_buemi',
+
+                    type:'driver',
+
+                    title:'Sébastien Buemi',
+
+                    image:'assets/images/driver3.jpg',
+
+                    description:'Toyota Gazoo Racing'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/driver3.jpg"
+                 alt="Sébastien Buemi" loading="lazy" decoding="async">
+
+            <h3>
+
+                Sébastien Buemi
+
+            </h3>
+
+            <p>
+
+                Toyota Gazoo Racing
+
+            </p>
+
+            <button class="view-details-btn" 
+                    data-id="sebastien-buemi" 
+                    data-title="Sébastien Buemi" 
+                    data-stats="Toyota Gazoo Racing" 
+                    data-image="assets/images/driver3.jpg">
+                VIEW DETAILS
+            </button>
+
+        </div>
+
+        <!-- Alex Lynn -->
+
+        <div class="driver-card">
+
+            <button
+                class="favorite-btn"
+                onclick="toggleFavorite({
+
+                    id:'alex_lynn',
+
+                    type:'driver',
+
+                    title:'Alex Lynn',
+
+                    image:'assets/images/driver4.jpg',
+
+                    description:'Cadillac Racing'
+
+                })">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+            <img src="assets/images/driver4.jpg"
+                 alt="Alex Lynn" loading="lazy" decoding="async">
+
+            <h3>
+
+                Alex Lynn
+
+            </h3>
+
+            <p>
+
+                Cadillac Racing
+
+            </p>
+
+            <button class="view-details-btn" 
+                    data-id="alex-lynn" 
+                    data-title="Alex Lynn" 
+                    data-stats="Cadillac Racing" 
+                    data-image="assets/images/driver4.jpg">
+                VIEW DETAILS
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         FOOTER
+    =========================== -->
+
+    <footer>
+
+        <h3>
+
+            24 HOURS OF LE MANS
+
+        </h3>
+
+        <p>
+
+            Engineering. Performance. Endurance.
+
+        </p>
+
+        <a href="favorites.html">
+
+            <i class="fa-solid fa-heart"></i>
+
+            View My Favorites
+
+        </a>
+
+    </footer>
+
+    <!-- SweetAlert2 -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript -->
+
+    <script defer src="js/drivers.js"></script>
+    <script defer src="js/nav.js"></script>
+
+    <!-- VIEW DETAILS MODAL -->
+    <div id="details-modal" class="details-modal" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="close-modal-btn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Dynamic Item Info -->
+            <div class="modal-header">
+                <img id="modal-image" src="" alt="Item Image" loading="lazy">
+                <div class="modal-info">
+                    <h2 id="modal-title">Name</h2>
+                    <p id="modal-stats">Stats</p>
+                </div>
+            </div>
+
+            <!-- Reviews & Ratings Section -->
+            <div class="modal-reviews-section">
+                <h3>User Reviews & Ratings</h3>
+                
+                <form id="review-form">
+                    <input type="hidden" id="current-item-id">
+                    
+                    <div class="rating-input">
+                        <label for="review-rating">Rating (1-5):</label>
+                        <input type="number" id="review-rating" min="1" max="5" required>
+                        <i class="fa-solid fa-star" style="color: #c00000;"></i>
+                    </div>
+                    
+                    <textarea id="review-text" placeholder="Share your thoughts..." rows="3" required></textarea>
+                    <button type="submit" class="submit-review-btn">Submit Review</button>
+                </form>
+
+                <div class="reviews-list-container">
+                    <h4>Recent Reviews</h4>
+                    <ul id="reviews-list">
+                        <!-- Reviews injected here via JS -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

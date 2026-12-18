@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Favorites | 24 Hours of Le Mans</title>
+
+    <meta name="description"
+          content="Manage your favorite Le Mans cars and drivers.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/favorites.css">
+    <link rel="stylesheet"
+          href="css/responsive-nav.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="overlay"></div>
+
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-flag-checkered"></i>
+
+            <span>24 HOURS OF LE MANS</span>
+
+        </div>
+
+        <nav class="navbar">
+
+            <a href="dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Dashboard
+
+            </a>
+
+            <a href="cars.html">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                Cars
+
+            </a>
+
+            <a href="drivers.html">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Drivers
+
+            </a>
+
+            <a href="profile.html">
+
+                <i class="fa-solid fa-user"></i>
+
+                Profile
+
+            </a>
+
+            <a href="favorites.html"
+               class="active">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Favorites
+
+            </a>
+
+        </nav>
+
+        <div class="header-actions">
+
+            <button
+                class="logout-btn"
+                id="logoutBtn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+        </div>
+
+        <button class="portal-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <!-- ==========================================
+         HERO
+    =========================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                My Favorites
+
+            </h1>
+
+            <p>
+
+                Save your favorite Le Mans legends,
+                Hypercars, GT cars and Drivers.
+
+            </p>
+
+        </div>
+
+        <div class="favorite-summary">
+
+            <div class="summary-card">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <h2 id="favoriteCount">
+
+                    0
+
+                </h2>
+
+                <span>
+
+                    Total Favorites
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         FILTER BAR
+    =========================================== -->
+
+    <section class="filter-section">
+
+        <button
+            class="filter-btn active"
+            data-filter="all">
+
+            All
+
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="cars">
+
+            Cars
+
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="drivers">
+
+            Drivers
+
+        </button>
+
+        <button
+            class="filter-btn"
+            id="clearFavorites">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Clear All
+
+        </button>
+
+    </section>
+
+    <!-- ==========================================
+         FAVORITES GRID
+    =========================================== -->
+
+    <main class="favorites-container">
+
+        <div
+            class="favorites-grid"
+            id="favoritesGrid">
+                    </div>
+
+        <!-- ==========================================
+             EMPTY STATE
+        =========================================== -->
+
+        <div
+            class="empty-state"
+            id="emptyState">
+
+            <i class="fa-regular fa-heart"></i>
+
+            <h2>
+
+                No Favorites Yet
+
+            </h2>
+
+            <p>
+
+                You haven't added any favorite cars or drivers yet.
+
+            </p>
+
+            <a
+                href="cars.html"
+                class="browse-btn">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                Browse Cars
+
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- ==========================================
+         QUICK ACTIONS
+    =========================================== -->
+
+    <section class="quick-actions">
+
+        <a
+            href="cars.html"
+            class="action-card">
+
+            <i class="fa-solid fa-car-side"></i>
+
+            <h3>
+
+                Explore Cars
+
+            </h3>
+
+            <p>
+
+                Discover legendary Le Mans Hypercars.
+
+            </p>
+
+        </a>
+
+        <a
+            href="drivers.html"
+            class="action-card">
+
+            <i class="fa-solid fa-user-group"></i>
+
+            <h3>
+
+                Explore Drivers
+
+            </h3>
+
+            <p>
+
+                View legendary racing drivers.
+
+            </p>
+
+        </a>
+
+        <a
+            href="dashboard.html"
+            class="action-card">
+
+            <i class="fa-solid fa-gauge-high"></i>
+
+            <h3>
+
+                Dashboard
+
+            </h3>
+
+            <p>
+
+                Return to your personal dashboard.
+
+            </p>
+
+        </a>
+
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="footer">
+
+        <p>
+
+            © 2026 24 Hours of Le Mans
+
+            <span>|</span>
+
+            Favorites System
+
+            <span>|</span>
+
+            Designed & Developed by
+
+            <strong>Meet Sondagar</strong>
+
+        </p>
+
+    </footer>
+
+    <!-- SweetAlert2 -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript -->
+
+    <script defer src="js/favorites.js"></script>
+    <script defer src="js/nav.js"></script>
+
+</body>
+
+</html>
